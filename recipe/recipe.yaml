@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.3"
+  version: "1.0.4"
   python_min: "3.13"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/aiowebdav2/aiowebdav2-${{ version }}.tar.gz
-  sha256: ee91552e5ddc41fb9be7710b47ff0dc43713145b9b1ea7829dcd9493adcdecd8
+  sha256: 873ff49d7f26e84a1a2ac9338afa97755f41b315267b730680bf2e9eb22e3e87
 
 build:
   number: 0
